@@ -1,0 +1,618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260603085125K9K8LT</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202606030851252I9FQQ</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>El torneo de los poderes</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Eduardo Peñalver Gil</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1780396085640</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>493ea3bf-1c5a-4baf-ae5a-4a694a22ac71</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>El torneo de los poderes</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>El torneo de los poderes</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>El torneo de los poderes</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>493ea3bf-1c5a-4baf-ae5a-4a694a22ac71</odePageId>
+      <odeBlockId>block-1780396212858-kx8lgfy5w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>493ea3bf-1c5a-4baf-ae5a-4a694a22ac71</odePageId>
+          <odeBlockId>block-1780396212858-kx8lgfy5w</odeBlockId>
+          <odeIdeviceId>idevice-1780396212839-a4wb53zyn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Título descriptivo:</strong> El torneo de los poderes. En esta Situación de Aprendizaje se realizará un torneo sobre distintos juegos alternativos que podemos encontrar hoy en día. Además, se implementará una metodología basada en la gamificación en la que el alumnado podrá ganar tarjetas con ciertos poderes para poder usar en este torneo.</p>
+<p><strong>Centro de interés o temática:</strong> mejorar y potenciar las relaciones sociales, motivación y fair play en competición a través de Juegos Alternativos y Gamificación. </p>
+<p><strong>Nivel al que va dirigido:</strong> 6º Educación Primaria</p>
+<p><strong>Temporalización aproximada:</strong> 8 sesiones</p>
+<p><strong>Materia o materias implicadas: </strong>Educación Física, Lengua Castellana y Literatura y Educación en Valores Cívicos</p>
+<p><strong>Idioma:</strong> Castellano</p>
+<p><strong>Descripción general de lo que se pretende que el alumnado aprenda o trabaje:</strong><br />A través de esta Situación de Aprendizaje se pretende que el alumnado mejore su comportamiento entre ellos mismos en situaciones de competición debido a la alta competitividad que pueden causar este tipo de juegos. Es por ello, que el objetivo principal, aparte de que mejoren su condición motriz, sea que mejoren sus habilidades sociales entendiendo y siendo entendidos por los compañeros al mismo tiempo que se motiven entre ellos y entiendan que en las competiciones escolares lo importante es la unión y el compromiso y no solo un mero resultado. Por ello, para empezar dicha Situación de Aprendizaje comenzaré con la siguiente pregunta. ¿Podemos conseguir mejorar las relaciones y actitudes en clase, a través de una actividad novedosa?</p>
+<p><br /></p>
+<p><img src="{{context_path}}/content/resources/patiofutbol.jpg" title="&quot;Practicamos los juegos y deportes alternativos&quot;" width="644" height="362" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780396212839-a4wb53zyn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Título descriptivo:</strong> El torneo de los poderes. En esta Situación de Aprendizaje se realizará un torneo sobre distintos juegos alternativos que podemos encontrar hoy en día. Además, se implementará una metodología basada en la gamificación en la que el alumnado podrá ganar tarjetas con ciertos poderes para poder usar en este torneo.</p>\n<p><strong>Centro de interés o temática:</strong> mejorar y potenciar las relaciones sociales, motivación y fair play en competición a través de Juegos Alternativos y Gamificación. </p>\n<p><strong>Nivel al que va dirigido:</strong> 6º Educación Primaria</p>\n<p><strong>Temporalización aproximada:</strong> 8 sesiones</p>\n<p><strong>Materia o materias implicadas: </strong>Educación Física, Lengua Castellana y Literatura y Educación en Valores Cívicos</p>\n<p><strong>Idioma:</strong> Castellano</p>\n<p><strong>Descripción general de lo que se pretende que el alumnado aprenda o trabaje:</strong><br />A través de esta Situación de Aprendizaje se pretende que el alumnado mejore su comportamiento entre ellos mismos en situaciones de competición debido a la alta competitividad que pueden causar este tipo de juegos. Es por ello, que el objetivo principal, aparte de que mejoren su condición motriz, sea que mejoren sus habilidades sociales entendiendo y siendo entendidos por los compañeros al mismo tiempo que se motiven entre ellos y entiendan que en las competiciones escolares lo importante es la unión y el compromiso y no solo un mero resultado. Por ello, para empezar dicha Situación de Aprendizaje comenzaré con la siguiente pregunta. ¿Podemos conseguir mejorar las relaciones y actitudes en clase, a través de una actividad novedosa?</p>\n<p><br /></p>\n<p><img src=\"{{context_path}}/content/resources/patiofutbol.jpg\" title=\"&quot;Practicamos los juegos y deportes alternativos&quot;\" width=\"644\" height=\"362\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780396704047-c4r3zuwrb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Protección de datos y derechos digitales</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Protección de datos y derechos digitales</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780396704047-c4r3zuwrb</odePageId>
+      <odeBlockId>block-1780396749316-mz8o9tv3x</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780396704047-c4r3zuwrb</odePageId>
+          <odeBlockId>block-1780396749316-mz8o9tv3x</odeBlockId>
+          <odeIdeviceId>idevice-1780396749313-1tmi8rsju</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</p>
+<p>En este proyecto trabajamos también la importancia de la protección de datos personales y el uso responsable de la tecnología.</p>
+<p>El alumnado aprende a:</p>
+<p>- Respetar la privacidad propia y de los demás</p>
+<p>- Utilizar recursos digitales de forma segura</p>
+<p>- Ser consciente de su huella digital</p>
+<p>- Usar internet de manera responsable</p>
+<p></p>
+<p>RECURSO DEL PROYECTO</p>
+<p>Como apoyo a este contenido, se ha creado una infografía explicativa:</p>
+<p><a href="https://docs.google.com/document/d/1HmKDLk4sr2p7WQKulejioScYIVRObkOz6Ser05F0L38/edit?tab=t.0">https://docs.google.com/document/d/1HmKDLk4sr2p7WQKulejioScYIVRObkOz6Ser05F0L38/edit?tab=t.0</a></p>
+<p>OBJETIVO</p>
+<p>Desarrollar la competencia digital del alumnado fomentando un uso seguro, crítico y responsable de las tecnologías</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780396749313-1tmi8rsju","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>PROTECCIÓN DE DATOS Y DERECHOS DIGITALES</p>\n<p>En este proyecto trabajamos también la importancia de la protección de datos personales y el uso responsable de la tecnología.</p>\n<p>El alumnado aprende a:</p>\n<p>- Respetar la privacidad propia y de los demás</p>\n<p>- Utilizar recursos digitales de forma segura</p>\n<p>- Ser consciente de su huella digital</p>\n<p>- Usar internet de manera responsable</p>\n<p></p>\n<p>RECURSO DEL PROYECTO</p>\n<p>Como apoyo a este contenido, se ha creado una infografía explicativa:</p>\n<p><a href=\"https://docs.google.com/document/d/1HmKDLk4sr2p7WQKulejioScYIVRObkOz6Ser05F0L38/edit?tab=t.0\">https://docs.google.com/document/d/1HmKDLk4sr2p7WQKulejioScYIVRObkOz6Ser05F0L38/edit?tab=t.0</a></p>\n<p>OBJETIVO</p>\n<p>Desarrollar la competencia digital del alumnado fomentando un uso seguro, crítico y responsable de las tecnologías</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780397190043-qbkve2c3b</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿Qué vamos a hacer?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Qué vamos a hacer?</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780397190043-qbkve2c3b</odePageId>
+      <odeBlockId>block-1780397197476-84ut45ltm</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780397190043-qbkve2c3b</odePageId>
+          <odeBlockId>block-1780397197476-84ut45ltm</odeBlockId>
+          <odeIdeviceId>idevice-1780397197472-d378luqr5</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>La herramienta que llevaré a cabo para mi producto final será un editor de vídeos, ya que mi alumnado de 6º EP en el área de Educación Física realizará un vídeo tutorial de cómo se juegan a distintos deportes/juegos alternativos incluyendo (reglas de juego, normas, fairplay,etc.).</p>
+<p>Por ello, me he decantado por el editor "Wevideo" ya que en él, de una manera fácil y sencilla, mi alumnado podrá cortar/pegar diferentes vídeos así como sus voces para una mejor y mayor explicación sobre dichos juegos alternativos.</p>
+<p>He de decir que mi alumnado cuenta con tablet que incorporan cámara de vídeo, por lo que tras las grabaciones necesarias, se emplearán los papeles de (coordinador de vídeo, coordinador de audio, responsable de tablet, responsable de guion, responsable del comportamiento) para que el trabajo en grupo sea más asequible. </p>
+<p>Además, yo como docente, los acompañaré en todo momento en esta aventura para asegurarme de que están haciendo lo correcto y corregirles los errores necesarios.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780397197472-d378luqr5","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La herramienta que llevaré a cabo para mi producto final será un editor de vídeos, ya que mi alumnado de 6º EP en el área de Educación Física realizará un vídeo tutorial de cómo se juegan a distintos deportes/juegos alternativos incluyendo (reglas de juego, normas, fairplay,etc.).</p>\n<p>Por ello, me he decantado por el editor \"Wevideo\" ya que en él, de una manera fácil y sencilla, mi alumnado podrá cortar/pegar diferentes vídeos así como sus voces para una mejor y mayor explicación sobre dichos juegos alternativos.</p>\n<p>He de decir que mi alumnado cuenta con tablet que incorporan cámara de vídeo, por lo que tras las grabaciones necesarias, se emplearán los papeles de (coordinador de vídeo, coordinador de audio, responsable de tablet, responsable de guion, responsable del comportamiento) para que el trabajo en grupo sea más asequible. </p>\n<p>Además, yo como docente, los acompañaré en todo momento en esta aventura para asegurarme de que están haciendo lo correcto y corregirles los errores necesarios.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780399839983-l787rsano</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Curación de contenidos</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Curación de contenidos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780399839983-l787rsano</odePageId>
+      <odeBlockId>block-1780399842571-sxs54eq5w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780399839983-l787rsano</odePageId>
+          <odeBlockId>block-1780399842571-sxs54eq5w</odeBlockId>
+          <odeIdeviceId>idevice-1780399842566-fxcqimsdn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Herramientas para la recopilación de información</strong></p>
+<p>Como herramienta para recopilar información y que se le ofrecerá a mi alumnado para que apunten todas las ideas que están teniendo en su producto final utilizaré “Notas Online”, aunque ahora ha cambiado el nombre y se llama “MemoShare”. </p>
+<p><br />Me parece una aplicación muy práctica ya que puedes dividir las notas en tres columnas “Pendiente, En proceso, Terminado” de forma que en todo momento el alumnado pueda saber qué le queda por hacer, qué está cogiendo forma y qué ha terminado.</p>
+<p><br />Además, en esta aplicación pueden tener un calendario para que puedan saber y apuntar la fecha de entrega de los distintos trabajos que se les irá pidiendo.</p>
+<p><br />Por último, cabe reseñar que esta aplicación es totalmente gratuita y fácil de usar para un alumnado de 6º de Educación Primaria.</p>
+<p><br />A continuación, dejo el enlace de la misma: <a href="https://memoshare.app/">https://memoshare.app/</a></p>
+<p><br /><strong>Herramientas que yo uso a diario como docente</strong></p>
+<p><br />Como herramienta que uso a diario como docente y la cual veo fundamental en nuestro día a día para almacenar toda la información que vamos recibiendo o mandando tanto a familias como a alumnado es “Google Drive”.</p>
+<p><br />Esta aplicación te permite mandar y recibir archivos que pesan más de lo normal a través de un enlace directo al archivo a través de vía mail, Whatsapp, etc.</p>
+<p><br />Además, te permite guardar toda la información en distintas carpetas de forma que puedas trabajar y almacenar la información en lugares específicos.</p>
+<p><br />También te facilita la oportunidad de compartir información o archivos con otras personas y modificarla a la misma vez por lo que es ideal para trabajos grupales que tenga que hacer con otros compañeros docentes.</p>
+<p><br />Por último, resaltar que toda la información que incluimos, modificamos o borramos se hace al instante sin tener que estar guardando todo cada “X” tiempo ya que se guarda automáticamente y se hace de manera online.</p>
+<p><br />Como he comentado anteriormente, para mí es la herramienta más fundamental para trabajar como docente hoy en día y tener todo clasificado.</p>
+<p><br />A continuación, dejo el enlace del mismo: <a href="https://drive.google.com/drive/home">https://drive.google.com/drive/home</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780399842566-fxcqimsdn","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Herramientas para la recopilación de información</strong></p>\n<p>Como herramienta para recopilar información y que se le ofrecerá a mi alumnado para que apunten todas las ideas que están teniendo en su producto final utilizaré “Notas Online”, aunque ahora ha cambiado el nombre y se llama “MemoShare”. </p>\n<p><br />Me parece una aplicación muy práctica ya que puedes dividir las notas en tres columnas “Pendiente, En proceso, Terminado” de forma que en todo momento el alumnado pueda saber qué le queda por hacer, qué está cogiendo forma y qué ha terminado.</p>\n<p><br />Además, en esta aplicación pueden tener un calendario para que puedan saber y apuntar la fecha de entrega de los distintos trabajos que se les irá pidiendo.</p>\n<p><br />Por último, cabe reseñar que esta aplicación es totalmente gratuita y fácil de usar para un alumnado de 6º de Educación Primaria.</p>\n<p><br />A continuación, dejo el enlace de la misma: <a href=\"https://memoshare.app/\">https://memoshare.app/</a></p>\n<p><br /><strong>Herramientas que yo uso a diario como docente</strong></p>\n<p><br />Como herramienta que uso a diario como docente y la cual veo fundamental en nuestro día a día para almacenar toda la información que vamos recibiendo o mandando tanto a familias como a alumnado es “Google Drive”.</p>\n<p><br />Esta aplicación te permite mandar y recibir archivos que pesan más de lo normal a través de un enlace directo al archivo a través de vía mail, Whatsapp, etc.</p>\n<p><br />Además, te permite guardar toda la información en distintas carpetas de forma que puedas trabajar y almacenar la información en lugares específicos.</p>\n<p><br />También te facilita la oportunidad de compartir información o archivos con otras personas y modificarla a la misma vez por lo que es ideal para trabajos grupales que tenga que hacer con otros compañeros docentes.</p>\n<p><br />Por último, resaltar que toda la información que incluimos, modificamos o borramos se hace al instante sin tener que estar guardando todo cada “X” tiempo ya que se guarda automáticamente y se hace de manera online.</p>\n<p><br />Como he comentado anteriormente, para mí es la herramienta más fundamental para trabajar como docente hoy en día y tener todo clasificado.</p>\n<p><br />A continuación, dejo el enlace del mismo: <a href=\"https://drive.google.com/drive/home\">https://drive.google.com/drive/home</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780400274957-eb0nz3pci</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Línea temporal de las actividades</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Línea temporal de las actividades</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780400274957-eb0nz3pci</odePageId>
+      <odeBlockId>block-1780400292297-7hqz7gt4v</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780400274957-eb0nz3pci</odePageId>
+          <odeBlockId>block-1780400292297-7hqz7gt4v</odeBlockId>
+          <odeIdeviceId>idevice-1780400292293-n7z7y3er9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/mceclip0.png" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780400292293-n7z7y3er9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/mceclip0.png\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780400384913-3et5xdlq2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780400384913-3et5xdlq2</odePageId>
+      <odeBlockId>block-1780400387267-r3myaui7n</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780400384913-3et5xdlq2</odePageId>
+          <odeBlockId>block-1780400387267-r3myaui7n</odeBlockId>
+          <odeIdeviceId>idevice-1780400387264-1vn5m0bsi</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Criterios de evaluación seleccionados</p>
+<p><a href="https://docs.google.com/document/d/1IeZF3UiOnB8b-bnQv6SgskA6CRus6VWT/edit">https://docs.google.com/document/d/1IeZF3UiOnB8b-bnQv6SgskA6CRus6VWT/edit</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780400387264-1vn5m0bsi","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Criterios de evaluación seleccionados</p>\n<p><a href=\"https://docs.google.com/document/d/1IeZF3UiOnB8b-bnQv6SgskA6CRus6VWT/edit\">https://docs.google.com/document/d/1IeZF3UiOnB8b-bnQv6SgskA6CRus6VWT/edit</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780467560813-bxki06o9m</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Guía didáctica</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Guía didáctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780467560813-bxki06o9m</odePageId>
+      <odeBlockId>block-1780467563186-srniqcyyj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780467560813-bxki06o9m</odePageId>
+          <odeBlockId>block-1780467563186-srniqcyyj</odeBlockId>
+          <odeIdeviceId>idevice-1780467563184-uzygbbsqm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este proyecto está diseñado para el área de Educación Física en 6º de Educación Primaria.</p>
+<p><strong>Relación de tareas y evaluación</strong></p>
+<p><strong>- </strong>Juegos de pases y recepciones con distintos balones → Adquirir las habilidades motrices básicas</p>
+<p>- Reconocimiento de las reglas de cada juego alternativo → Interiorizar las reglas básicas de Pinfuvote, Dodgeball y Fortnite Educativo</p>
+<p>- Uso de recursos digitales → Iniciarse en la competencia digital</p>
+<p><strong>Competencias clave trabajadas</strong></p>
+<p>- Competencia en comunicación lingüística</p>
+<p>- Competencia digital</p>
+<p>- Competencia personal, social y de aprender a aprender</p>
+<p><strong>Metodología</strong></p>
+<p>El proyecto se basa en metodologías activas a través del uso de tarjetas de gamificación y el uso de recursos digitales, fomentando la participación activa del alumnado.</p>
+<p><strong>Atención a la diversidad (DUA)</strong></p>
+<p>Se ofrecen diferentes formas de participación a través de:</p>
+<p>- Uso de pictogramas para la comunicación y adquisición del contenido</p>
+<p>- Expresión oral y escrita</p>
+<p>- Uso de la metodología hermanados (alumno tutor)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780467563184-uzygbbsqm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este proyecto está diseñado para el área de Educación Física en 6º de Educación Primaria.</p>\n<p><strong>Relación de tareas y evaluación</strong></p>\n<p><strong>- </strong>Juegos de pases y recepciones con distintos balones → Adquirir las habilidades motrices básicas</p>\n<p>- Reconocimiento de las reglas de cada juego alternativo → Interiorizar las reglas básicas de Pinfuvote, Dodgeball y Fortnite Educativo</p>\n<p>- Uso de recursos digitales → Iniciarse en la competencia digital</p>\n<p><strong>Competencias clave trabajadas</strong></p>\n<p>- Competencia en comunicación lingüística</p>\n<p>- Competencia digital</p>\n<p>- Competencia personal, social y de aprender a aprender</p>\n<p><strong>Metodología</strong></p>\n<p>El proyecto se basa en metodologías activas a través del uso de tarjetas de gamificación y el uso de recursos digitales, fomentando la participación activa del alumnado.</p>\n<p><strong>Atención a la diversidad (DUA)</strong></p>\n<p>Se ofrecen diferentes formas de participación a través de:</p>\n<p>- Uso de pictogramas para la comunicación y adquisición del contenido</p>\n<p>- Expresión oral y escrita</p>\n<p>- Uso de la metodología hermanados (alumno tutor)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1780468654188-yo4bcen5p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Créditos y licencia</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Créditos y licencia</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1780468654188-yo4bcen5p</odePageId>
+      <odeBlockId>block-1780468655991-65btiyiqw</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1780468654188-yo4bcen5p</odePageId>
+          <odeBlockId>block-1780468655991-65btiyiqw</odeBlockId>
+          <odeIdeviceId>idevice-1780468655990-5e21hcizl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Autoría</strong></p>
+<p>Este proyecto ha sido elaborado por Eduardo Peñalver Gil, docente responsable dentro del curso de Competencia Digital Docente (nivel B2).</p>
+<p><strong>Descripción</strong></p>
+<p>El proyecto educativo "El torneo de los poderes", dirigido a 6º de Educación Primaria, está centrado en el conocimiento y fomento de diversos juegos/deportes alternativos a través del uso de la gamificación y la vinculación con el uso de la competencia digital mediante la realización de un videotutorial. </p>
+<p><strong>Licencia</strong></p>
+<p>Este recurso se publica bajo licencia:</p>
+<p>Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA 4.0)</p>
+<p><strong>Uso educativo</strong></p>
+<p>Material diseñado con fines educativos, abierto a su reutilización y adaptación respetando la licencia indicada.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1780468655990-5e21hcizl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Autoría</strong></p>\n<p>Este proyecto ha sido elaborado por Eduardo Peñalver Gil, docente responsable dentro del curso de Competencia Digital Docente (nivel B2).</p>\n<p><strong>Descripción</strong></p>\n<p>El proyecto educativo \"El torneo de los poderes\", dirigido a 6º de Educación Primaria, está centrado en el conocimiento y fomento de diversos juegos/deportes alternativos a través del uso de la gamificación y la vinculación con el uso de la competencia digital mediante la realización de un videotutorial. </p>\n<p><strong>Licencia</strong></p>\n<p>Este recurso se publica bajo licencia:</p>\n<p>Creative Commons Reconocimiento-CompartirIgual 4.0 (CC BY-SA 4.0)</p>\n<p><strong>Uso educativo</strong></p>\n<p>Material diseñado con fines educativos, abierto a su reutilización y adaptación respetando la licencia indicada.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
